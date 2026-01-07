@@ -1,0 +1,60 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using Microsoft.AspNetCore.Mvc;
+
+namespace myfirstapi.controllers
+{
+    [ApiController]
+    [Route("[controller]")]
+    public class StudentController : ControllerBase
+    {
+        // [HttpGet]
+        // public string justChecking()
+        // {
+        //     return "This is coming from our API controller";
+        // }
+        public List<string> studentList = new();
+
+        public StudentController()
+        {
+            studentList.Add("Jacob");
+            studentList.Add("Ken");
+            studentList.Add("Isaiah");
+        }
+        //CRUD Functions
+        //C reate --> POST
+        [HttpPost]
+        [Route("AddStudent/{studentToAdd}")]
+        public List<string> AddToStudentList(string studentToAdd)
+        {
+            studentList.Add(studentToAdd);
+            return studentList;
+        }
+
+        //R ead --> GET
+        [HttpGet]
+        [Route("FetchStudentList")]
+        public List<string> GetStudents()
+        {
+            return studentList;
+        }
+        //U pdate --> PUT
+        [HttpPut]
+        [Route("EditStudent/{studentToEdit}/{newStudentName}")]
+        public List<string> EditStudentFromList(string studentToEdit, string newStudentName)
+        {
+            studentList[studentList.IndexOf(studentToEdit)] = newStudentName;
+            return studentList;
+        }
+        //D elete --> DELETE
+        [HttpDelete]
+        [Route("RemoveStudent/{studentToRemove}")]
+        public List<string> RemoveStudentFromList(string studentToRemove)
+        {
+            studentList.Remove(studentToRemove);
+            return studentList;
+        }
+    }
+}
