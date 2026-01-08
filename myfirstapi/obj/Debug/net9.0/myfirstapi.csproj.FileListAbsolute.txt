@@ -145,3 +145,4 @@
 /Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Week 1/Day 1 Net 8 Setup Api/myfirstapi/bin/Debug/net9.0/runtimes/win-arm64/native/e_sqlite3.dll
 /Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Week 1/Day 1 Net 8 Setup Api/myfirstapi/bin/Debug/net9.0/runtimes/win-x64/native/e_sqlite3.dll
 /Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Week 1/Day 1 Net 8 Setup Api/myfirstapi/bin/Debug/net9.0/runtimes/win-x86/native/e_sqlite3.dll
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Week 1/Day 1 Net 8 Setup Api/myfirstapi/obj/Debug/net9.0/myfirstapi.sourcelink.json
